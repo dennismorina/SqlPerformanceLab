@@ -7,6 +7,7 @@
     <ProjectReference Include="..\SqlPerformanceLab.Core\SqlPerformanceLab.Core.csproj" />
     <PackageReference Include="Microsoft.Data.SqlClient" />
 	<PackageReference Include="System.Security.Cryptography.Pkcs" />
+    <PackageReference Include="Microsoft.Bcl.Cryptography" />
   </ItemGroup>
 
   <ItemGroup>
